@@ -1,0 +1,71 @@
+# General
+.DS_Store
+Thumbs.db
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual environments
+env/
+venv/
+.venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Packaging / build
+build/
+dist/
+*.egg-info/
+pip-wheel-metadata/
+*.spec
+
+# Jupyter
+.ipynb_checkpoints/
+*.nbconvert.ipynb
+
+# Notebook outputs / TensorBoard
+runs/
+tensorboard/
+logs/
+
+# Deep learning artifacts (models, weights, checkpoints, datasets)
+models/
+checkpoints/
+weights/
+data/
+datasets/
+raw_data/
+processed_data/
+results/
+outputs/
+experiments/
+
+# Common model file extensions
+*.h5
+*.hdf5
+*.pt
+*.pth
+*.ckpt
+*.onnx
+
+# IDEs and editors
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Secrets / env files
+.env
+.env.*
+credentials.json
+*.pem
+*.key
+
+# Testing / coverage
+.pytest_cache/
+.coverage
+htmlcov/
