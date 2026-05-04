@@ -69,3 +69,17 @@ credentials.json
 .pytest_cache/
 .coverage
 htmlcov/
+# Malaysia dataset
+malysia/
+malysia_dataset/
+malysia.zip
+malysia.tar.gz
+malysia.csv
+
+# alternative spelling
+malaysia/
+malaysia_dataset/
+malaysia.zip
+malaysia.tar.gz
+malaysia.csv
+malaysia_dataset/
